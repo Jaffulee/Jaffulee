@@ -62,6 +62,9 @@ AI Vehicle Tracking, Counting & Lane Estimation (click to watch)
 - **MCP Documentation Explorer** — local and remote MCP workflows for LLM-driven document exploration
   Repo: https://github.com/Jaffulee/MCP_Documentation_Explorer
 
+- **CV CI/CD** — generates multiple CV variants from one structured YAML source, with automated validation and rendering.
+  Repo: https://github.com/Jaffulee/CI-CD-CV
+
 ---
 
 ## Data Engineering Projects
