@@ -2,10 +2,11 @@
 
 # Hi, I’m Jeffrey Thompson
 
-**Data Engineering & Analytics Consultant**  
+**Data Engineer**
+
 Building reliable data pipelines and turning complex data into clear, trusted insights.
 
-This profile highlights public projects, writing, and learning resources. It is not a full CV; much of my client and professional delivery work is not publicly available.
+This profile highlights public projects, writing, and learning resources. I share a few professional highlights alongside them.
 
 - GitHub: https://github.com/Jaffulee  
 - LinkedIn: https://www.linkedin.com/in/jeffrey-brian-thompson/  
@@ -14,7 +15,7 @@ This profile highlights public projects, writing, and learning resources. It is 
 ---
 
 ## About
-I’m a data engineering and analytics consultant with a strong mathematical background, working at the intersection of data engineering, analytics, and statistics. I care about building systems people can trust, and explaining complex ideas clearly.
+I’m a data engineer with a strong mathematical background, working at the intersection of data engineering, analytics, and statistics. I care about building systems people can trust, and explaining complex ideas clearly.
 
 **Academic background**
 - Master of Advanced Study in Pure Mathematics (Part III), University of Cambridge  
