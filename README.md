@@ -24,11 +24,11 @@ I’m a data engineer with a strong mathematical background, working at the inte
 ---
 
 ## Skills & Tools
-- **Languages:** Python, SQL  
-- **Data engineering:** Automated pipelines, medallion architectures (Bronze–Silver–Gold), CDC  
-- **Platforms:** Snowflake, dbt  
-- **Analytics:** Tableau, Power BI, Alteryx  
-- **Cloud & tooling:** AWS (S3, EC2), GitHub, Azure  
+- **Languages:** Python, SQL
+- **Data engineering:** Event-driven pipelines, dimensional modelling, medallion architectures, CDC, and data quality checks
+- **Data platforms:** Snowflake (dbt and DCM Projects), PostgreSQL, Oracle
+- **Cloud & delivery:** AWS (S3, EC2, Lambda, Glue, RDS, Secrets Manager), Azure, Terraform, Docker, GitHub Actions
+- **Analytics:** Tableau, Power BI, Alteryx
 
 ---
 
@@ -97,6 +97,8 @@ A connected set of projects demonstrating an end-to-end analytics pipeline:
 ## Tutorials & Follow-Alongs
 
 Step-by-step guides and starter repositories designed to be cloned, run locally, and reused:
+
+- **PostgreSQL Live-Data Course** — build a local event pipeline and explore duplicate events, reliable delivery, indexing, and recovery, with an optional AWS RDS and Lambda lab. [Repository](https://github.com/Jaffulee/postgres-learning)
 
 - **Getting Started with GitHub and Python (VS Code)**  
   https://github.com/Jaffulee/getting_started_using_github_and_python
