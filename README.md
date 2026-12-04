@@ -60,7 +60,10 @@ AI Vehicle Tracking, Counting & Lane Estimation (click to watch)
   Repo: https://github.com/Jaffulee/AI-Car-Counting
 
 - **LLM Notebook** — a local-first framework for tool-using AI applications, with source evidence and inspectable audit logs.
-  [Repository](https://github.com/Jaffulee/llm_notebook) · [Related MCP Documentation Explorer](https://github.com/Jaffulee/MCP_Documentation_Explorer)
+  Repo: https://github.com/Jaffulee/llm_notebook
+
+- **MCP Documentation Explorer** — local and remote MCP workflows for LLM-driven document exploration
+  Repo: https://github.com/Jaffulee/MCP_Documentation_Explorer
 
 - **CV CI/CD** — generates multiple CV variants from one structured YAML source, with automated validation and rendering.
   Repo: https://github.com/Jaffulee/CI-CD-CV
